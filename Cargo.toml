@@ -1,0 +1,8 @@
+[package]
+name = "e-currency"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "E-values as decision currency: anytime-valid bidding for scarce slots, peek-proof by construction"
+keywords = ["e-value", "anytime-valid", "allocation", "decision"]
+categories = ["algorithms", "science"]
